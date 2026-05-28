@@ -1,0 +1,6 @@
+{
+  "name": "Battery Alarm & Power Drop Monitor",
+  "description": "A device power monitor and repeating critical level alarm featuring customizable sound alerts and a floating power drop timer widget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
